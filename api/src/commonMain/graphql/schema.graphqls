@@ -1,0 +1,14 @@
+type Query {
+    users: [User!]!
+}
+
+type User {
+    id: ID!
+    someField: Int!
+    someObject: SomeObject!
+}
+
+type SomeObject {
+    someField: Int!
+    someObject: SomeObject
+}

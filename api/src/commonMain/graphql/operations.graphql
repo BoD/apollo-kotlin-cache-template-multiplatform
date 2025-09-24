@@ -1,0 +1,15 @@
+query Users {
+    users {
+        id
+        someField
+        someObject {
+            someField
+            someObject {
+                someField
+                someObject {
+                    someField
+                }
+            }
+        }
+    }
+}
